@@ -1,0 +1,1 @@
+`ssis-winscptask` is a project to learn custom controls creation in SQL Server Intergation Services. For a start it contains code for Custom Task. There's a plan to learn other custom components (connection manager, log provider etc) but firs things first.
